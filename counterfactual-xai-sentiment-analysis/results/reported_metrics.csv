@@ -1,0 +1,13 @@
+metric,value,note,status
+validation_accuracy,0.833,Model validation accuracy reported in the paper,reported in paper; not independently reproduced
+counterfactual_flip_rate,0.926,Average sentiment flip success rate,reported in paper; not independently reproduced
+mean_original_confidence,0.966,Mean confidence before counterfactual edit,reported in paper; not independently reproduced
+mean_counterfactual_confidence,0.882,Mean confidence after counterfactual edit,reported in paper; not independently reproduced
+lime_modified_word_detection,0.741,LIME detection rate for modified sentiment word,reported in paper; not independently reproduced
+occlusion_modified_word_detection,0.667,"Custom mask-occlusion method, described as SHAP in the paper",reported in paper; not independently reproduced
+method_agreement,0.543,Agreement between explanation methods,reported in paper; not independently reproduced
+occlusion_internal_overlap,0.23,Internal top-feature overlap after counterfactual edit,reported in paper; not independently reproduced
+lime_internal_overlap,0.243,Internal top-feature overlap after counterfactual edit,reported in paper; not independently reproduced
+cross_method_original_overlap,0.589,Cross-method overlap on original texts,reported in paper; not independently reproduced
+occlusion_seconds_per_pair,0.57,Custom mask-occlusion runtime,reported in paper; not independently reproduced
+lime_seconds_per_pair,7.54,LIME runtime,reported in paper; not independently reproduced

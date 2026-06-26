@@ -1,0 +1,24 @@
+model:
+  base_model: FacebookAI/xlm-roberta-base
+  output_dir: artifacts/xlmr_sentiment
+  max_length: 128
+
+training:
+  seed: 42
+  validation_size: 0.15
+  learning_rate: 2.0e-5
+  train_batch_size: 16
+  eval_batch_size: 32
+  epochs: 3
+  weight_decay: 0.01
+
+explanations:
+  lime_num_samples: 1000
+  lime_top_k: 5
+  occlusion_top_k: 3
+  random_state: 42
+
+data:
+  train_csv: data/raw/train.csv
+  test_csv: data/raw/test.csv
+  counterfactual_pairs_csv: data/raw/counterfactual_pairs.csv

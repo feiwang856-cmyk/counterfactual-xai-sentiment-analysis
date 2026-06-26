@@ -1,0 +1,4 @@
+pair_id,original_text,counterfactual_text,modified_original,modified_counterfactual,source
+example-001,I love this movie.,I hate this movie.,love,hate,synthetic example
+example-002,The service was wonderful.,The service was disappointing.,wonderful,disappointing,synthetic example
+example-003,What a great day.,What a terrible day.,great,terrible,synthetic example
